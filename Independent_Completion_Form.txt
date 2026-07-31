@@ -1,0 +1,14 @@
+INDEPENDENT COMPLETION FORM
+
+Student Name: Sahar Alqadri
+
+
+My Contributions:
+- Designed the parent and child process structure.
+- Implemented the pipe and fork operation.
+- Implemented 10 producer threads and 20 consumer threads.
+- Added mutexes and semaphores for synchronization.
+- Added SIGUSR1 signaling for the graduate requirement.
+- Added progress output and sum calculations.
+- Added output redirection, Makefile, README, and report.
+

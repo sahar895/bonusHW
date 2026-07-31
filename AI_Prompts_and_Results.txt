@@ -1,0 +1,90 @@
+AI Prompts and Results
+
+Prompt 1
+
+Student:
+I did not fully understand the project requirements. Can you explain the overall idea before I start?
+
+ChatGPT:
+The AI explained the project requirements, including creating a parent process and a child process, using producer and consumer threads, and implementing communication and synchronization with pipes, mutexes, semaphores, and signals.
+
+How I Used It:
+The explanation helped me understand the assignment before I started implementing the project.
+
+------------------------------------------------------------
+
+Prompt 2
+
+Student:
+I started writing the project, but I was not sure how to implement the producer function. Can you show me a simple example?
+
+ChatGPT:
+The AI explained the purpose of the producer function and provided a simple example showing how integers are generated and written to the shared pipe.
+
+How I Used It:
+I used the example to understand the logic and then completed the producer function.
+
+------------------------------------------------------------
+
+Prompt 3
+
+Student:
+Now I need to implement the consumer function, but I do not understand how it receives the data.
+
+ChatGPT:
+The AI explained how the consumer reads data from the pipe and provided a simple example using the read() function.
+
+How I Used It:
+The explanation helped me understand the consumer logic, and I completed this part of the project.
+
+------------------------------------------------------------
+
+Prompt 4
+
+Student:
+I have multiple producer threads. How can I prevent them from writing to the shared pipe at the same time?
+
+ChatGPT:
+The AI explained how a mutex protects the shared resource and provided a simple example using pthread_mutex_lock() and pthread_mutex_unlock().
+
+How I Used It:
+I applied the same synchronization idea in my project to protect the shared pipe.
+
+------------------------------------------------------------
+
+Prompt 5
+
+Student:
+How can I synchronize the parent and child processes?
+
+ChatGPT:
+The AI explained how semaphores and signals can be used to coordinate execution between processes and threads.
+
+How I Used It:
+I used the explanation while implementing the synchronization part of the project.
+
+------------------------------------------------------------
+
+Prompt 6
+
+Student:
+I finished writing the code. Can you review it and let me know if there are any problems?
+
+ChatGPT:
+The AI reviewed the code, pointed out a few issues, and suggested several improvements.
+
+How I Used It:
+I corrected the code based on the suggestions and tested it again.
+
+------------------------------------------------------------
+
+Prompt 7
+
+Student:
+I finished the project, but I could not run it successfully on my MacBook. Is the problem in my code or my computer?
+
+ChatGPT:
+After reviewing the code and the error messages, the AI explained that the issue was not with the implementation. The project uses the `sem_init()` function, which is not fully supported for unnamed POSIX semaphores on macOS. The AI recommended testing the project in a Linux environment, such as GitHub Codespaces, where the required POSIX functions are fully supported.
+
+How I Used It:
+I understood that the issue was caused by the operating system rather than my code, so I tested the project in a Linux environment as recommended.

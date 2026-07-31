@@ -1,0 +1,77 @@
+Project Report
+
+Student Name: SaharAlqadri
+
+Project Title:
+Producer-Consumer Synchronization Using Processes and Threads in C
+
+Introduction
+
+In this project, I learned how to use operating system concepts in the C programming language. The goal was to build a producer-consumer application using processes, threads, and synchronization techniques. This project helped me better understand how processes communicate and how threads work together safely.
+
+Project Objective
+
+The objective of this project was to:
+- Create a parent process and a child process.
+- Create producer and consumer threads.
+- Exchange data between processes using a pipe.
+- Synchronize execution using mutexes, semaphores, and signals.
+- Test the program in a Linux environment.
+
+Project Development
+
+I started by reading the project instructions and understanding the required tasks.
+
+The first step was creating the parent process and child process using the fork() function. Then I created a pipe so the two processes could communicate with each other.
+
+After that, I implemented the producer threads. Their job was to generate random integers and write them into the shared pipe.
+
+Next, I implemented the consumer threads. They read the integers from the pipe and processed the received data.
+
+Because multiple producer threads write to the same pipe, I used a mutex to protect the shared resource and prevent race conditions.
+
+I also used semaphores and signals to synchronize the execution between the parent and child processes so that every part of the program runs in the correct order.
+
+After completing the implementation, I tested the program several times, fixed some small issues, and verified that it worked correctly.
+
+Tools and Functions Used
+
+During this project I used:
+- C Programming Language
+- Linux Operating System
+- fork()
+- pipe()
+- read()
+- write()
+- POSIX Threads (pthread)
+- pthread_create()
+- pthread_join()
+- pthread_mutex_lock()
+- pthread_mutex_unlock()
+- sem_init()
+- sem_wait()
+- sem_post()
+- signal()
+- kill()
+- wait() / waitpid()
+
+Challenges
+
+One challenge I faced was running the project on my MacBook. At first I thought there was a problem with my code, but after checking the error messages I learned that the issue was related to the sem_init() function. macOS does not fully support unnamed POSIX semaphores, while Linux does.
+
+To solve this problem, I tested the project in a Linux environment using GitHub Codespaces, where all the required POSIX functions were supported and the program ran correctly.
+
+What I Learned
+
+This project helped me understand:
+- The difference between processes and threads.
+- How producer-consumer synchronization works.
+- How mutexes prevent race conditions.
+- How semaphores coordinate execution.
+- How processes communicate using pipes.
+- How signals are used between processes.
+- Why Linux is commonly used for operating system programming.
+
+Conclusion
+
+This project gave me practical experience with operating system programming in C. I learned how to combine processes, threads, synchronization, and inter-process communication in one application. Although I faced some challenges during development, I solved them and successfully completed the project. Overall, this project improved my understanding of operating system concepts and strengthened my C programming skills.
